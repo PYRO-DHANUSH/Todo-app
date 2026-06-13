@@ -1,0 +1,124 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#dce8ff;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    width:500px;
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:20px;
+    color:#2f4f7f;
+}
+
+.input-box{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+input{
+    flex:1;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:10px;
+}
+
+#addBtn{
+    background:#7ea1ff;
+    color:white;
+    border:none;
+    padding:12px 18px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.filters{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.filters button{
+    border:none;
+    background:#c7d7ff;
+    padding:10px 15px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.task{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    background:#f7f9ff;
+    margin-bottom:10px;
+    padding:12px;
+    border-radius:12px;
+}
+
+.left{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.completed{
+    text-decoration:line-through;
+    color:gray;
+}
+
+.menu{
+    position:relative;
+}
+
+.menu-btn{
+    border:none;
+    background:none;
+    cursor:pointer;
+    font-size:18px;
+}
+
+.dropdown{
+    display:none;
+    position:absolute;
+    right:0;
+    top:25px;
+    background:white;
+    box-shadow:0 5px 10px rgba(0,0,0,0.1);
+    border-radius:8px;
+    overflow:hidden;
+}
+
+.dropdown button{
+    width:100%;
+    padding:10px;
+    border:none;
+    background:white;
+    cursor:pointer;
+}
+
+.dropdown button:hover{
+    background:#eef3ff;
+}
+
+.show{
+    display:block;
+}
